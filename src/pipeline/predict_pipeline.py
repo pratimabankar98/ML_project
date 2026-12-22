@@ -1,0 +1,1 @@
+## For prediction pipeline we will trigger all the components of the project in this file
